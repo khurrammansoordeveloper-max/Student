@@ -10,6 +10,7 @@ import saraPhoto from "./images/sara.png";
 function App() {
   return (
     <div>
+      <h1>Code update</h1>
       <Welcome />
       <Center />
       <Student name="Ali Khan" email="ali@example.com" rollNo="101" photo={aliPhoto} />
